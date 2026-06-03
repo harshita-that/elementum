@@ -1,0 +1,119 @@
+.services {
+  padding: 80px 24px;
+  background: #fff;
+}
+
+.services-inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.services-header {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.services-title {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 6vw, 72px);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.services-can {
+  background: var(--mint);
+  border-radius: 4px;
+  padding: 0 8px;
+}
+
+.services-offer {
+  border-bottom: 4px solid #111;
+  padding-bottom: 2px;
+}
+
+.services-badge-wrap {
+  margin-bottom: 8px;
+}
+
+.services-badge {
+  display: inline-block;
+  background: var(--yellow);
+  border: 1.5px solid #111;
+  border-radius: 4px;
+  padding: 4px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  font-family: var(--font-body);
+  box-shadow: 2px 2px 0 #111;
+}
+
+.services-deco-arrow {
+  position: absolute;
+  right: 20px;
+  top: 0;
+  opacity: 0.7;
+}
+
+.services-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid #e5e5e5;
+}
+
+.service-item {
+  display: grid;
+  grid-template-columns: 220px 1fr auto;
+  align-items: center;
+  gap: 24px;
+  padding: 22px 0;
+  border-bottom: 1px solid #e5e5e5;
+  cursor: pointer;
+  transition: background 0.2s;
+  border-radius: 4px;
+  padding-left: 8px;
+}
+.service-item:hover {
+  background: #fafafa;
+  padding-left: 16px;
+}
+
+.service-tag {
+  font-size: 12px;
+  color: #888;
+  line-height: 1.5;
+  font-family: var(--font-body);
+}
+
+.service-title {
+  font-family: var(--font-display);
+  font-size: clamp(18px, 2.5vw, 28px);
+  font-weight: 600;
+  color: #111;
+  transition: color 0.2s;
+}
+.service-item:hover .service-title { color: var(--pink); }
+
+.service-arrow {
+  width: 40px; height: 40px;
+  border: 1.5px solid #111;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, border-color 0.2s, transform 0.2s;
+  flex-shrink: 0;
+}
+.service-item:hover .service-arrow {
+  background: #111;
+  color: #fff;
+  transform: rotate(-45deg);
+}
+
+@media (max-width: 600px) {
+  .service-item {
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+  }
+  .service-tag { display: none; }
+}
